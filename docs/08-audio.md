@@ -128,3 +128,24 @@ Opened third of five. The two names handed to it are `FireAndIce` and
 `HiScores` at file `0x0E40` and `0x0E4C`, so the twenty-row high-score table in
 [06-text-and-credits.md](06-text-and-credits.md) is what the CD32 keeps in its
 battery-backed store.
+
+Both directions go through generic wrappers rather than through code with the
+size built in. The read path is
+
+```
+hunk0+0x000968   jsr  -54(a6)      GetNVInfo, d1 = -1
+                 jsr  -36(a6)      FreeNVData
+                 lea  FireAndIce,a0
+                 lea  HiScores,a1
+                 moveq #-1,d1
+                 jsr  -30(a6)      GetCopyNV
+                 move.w d2,d1      length, taken from d0 on entry
+                 subq.w #1,d1
+                 move.b (a0)+,(a2)+ ... dbra
+                 jsr  -36(a6)      FreeNVData
+```
+
+so **the stored size is a parameter, not a constant**. Four other discs in this
+set have a literal length at the call to `StoreNV` and a different literal at
+the read, which is how their store/read mismatches were spotted; that check
+cannot be run here without locating the wrapper's callers, and it was not.

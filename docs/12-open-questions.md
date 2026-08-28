@@ -139,3 +139,13 @@ which matches the twenty-row high-score table. "Of the day" implies a session
 scoreboard distinct from the `nonvolatile.library` one, but only one storage
 name pair (`FireAndIce` / `HiScores`) exists in the code. Whether the game
 keeps two tables or one was not determined.
+
+## 12. The `nonvolatile.library` record size
+
+Reads and writes go through two generic wrappers that take the length in `d0`
+([08-audio.md](08-audio.md)), so the stored and retrieved sizes are not
+literals at the library call and the store/read mismatch that four other discs
+in this set show cannot be checked. The wrappers' call sites were not located:
+a scan for `bsr` to either entry point returns nothing, so they are reached
+some other way. The high-score table is 20 rows of 16 bytes = 320 bytes, which
+is what the size ought to be.
