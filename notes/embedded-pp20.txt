@@ -1,0 +1,112 @@
+### _work/iso/FirePAL  (410184 bytes, whole-file entropy 6.151 b/B)
+    PP20 at 0x05aeb0  packed     496 ->    3600  olens=[9, 10, 12, 13]
+    windowed entropy, 51 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 7.218
+
+### _work/iso/FireNTSC  (409820 bytes, whole-file entropy 6.151 b/B)
+    PP20 at 0x05ad44  packed     496 ->    3600  olens=[9, 10, 12, 13]
+    windowed entropy, 51 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 7.209
+
+### _work/unpacked/Cores/Core1.bin  (115900 bytes, whole-file entropy 6.396 b/B)
+    PP20 at 0x019226  packed    1948 ->    7800  olens=[9, 10, 12, 13]
+    PP20 at 0x019bf0  packed    2268 ->    9200  olens=[9, 10, 12, 13]
+    PP20 at 0x01a7dc  packed    1576 ->   10000  olens=[9, 10, 12, 13]
+    PP20 at 0x01b08e  packed    2012 ->    8400  olens=[9, 10, 12, 13]
+    PP20 at 0x01bada  packed    1944 ->    8400  olens=[9, 10, 12, 13]
+    windowed entropy, 15 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 7.059
+
+### _work/unpacked/Cores/core2.bin  (105362 bytes, whole-file entropy 6.543 b/B)
+    PP20 at 0x0170da  packed    1560 ->    8400  olens=[9, 10, 12, 13]
+    PP20 at 0x01799a  packed    1544 ->    5800  olens=[9, 10, 12, 13]
+    PP20 at 0x0181b8  packed    1688 ->   10000  olens=[9, 10, 12, 13]
+    PP20 at 0x018ac8  packed    1800 ->    8400  olens=[9, 10, 12, 13]
+    PP20 at 0x019396  packed    1556 ->    8000  olens=[9, 10, 12, 13]
+    windowed entropy, 13 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 6.875
+
+### _work/unpacked/Cores/core3.bin  (117616 bytes, whole-file entropy 6.694 b/B)
+    PP20 at 0x01793c  packed    3580 ->   10000  olens=[9, 10, 12, 13]
+    PP20 at 0x018a30  packed    3896 ->   10000  olens=[9, 10, 12, 13]
+    PP20 at 0x019ba8  packed    3732 ->   10000  olens=[9, 10, 12, 13]
+    PP20 at 0x01acd6  packed    3392 ->   10000  olens=[9, 10, 12, 13]
+    PP20 at 0x01bc2c  packed    3376 ->   10000  olens=[9, 10, 12, 13]
+    windowed entropy, 15 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 7.401
+
+### _work/unpacked/Cores/core4.bin  (112820 bytes, whole-file entropy 6.020 b/B)
+    PP20 at 0x01a5fe  packed    1608 ->   10000  olens=[9, 10, 12, 13]
+    PP20 at 0x01ae42  packed     708 ->    2600  olens=[9, 10, 12, 13]
+    PP20 at 0x01b3c0  packed     504 ->    2600  olens=[9, 10, 12, 13]
+    windowed entropy, 14 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 7.132
+
+### _work/unpacked/Cores/core5.bin  (80100 bytes, whole-file entropy 6.241 b/B)
+    PP20 at 0x00fe2e  packed    2020 ->    7800  olens=[9, 10, 12, 13]
+    PP20 at 0x010872  packed    1964 ->    8400  olens=[9, 10, 12, 13]
+    PP20 at 0x011322  packed    2532 ->    8400  olens=[9, 10, 12, 13]
+    PP20 at 0x012140  packed    2512 ->    8600  olens=[9, 10, 12, 13]
+    PP20 at 0x012fd6  packed    1740 ->    8200  olens=[9, 10, 12, 13]
+    windowed entropy, 10 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 6.981
+
+### _work/unpacked/Cores/core6.bin  (87094 bytes, whole-file entropy 6.147 b/B)
+    PP20 at 0x013db4  packed    1916 ->   10000  olens=[9, 10, 12, 13]
+    PP20 at 0x014954  packed    1884 ->   10000  olens=[9, 10, 12, 13]
+    windowed entropy, 11 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 7.030
+
+### _work/unpacked/Cores/core7.bin  (299288 bytes, whole-file entropy 6.385 b/B)
+    PP20 at 0x047a7c  packed    2120 ->   10000  olens=[9, 10, 12, 13]
+    PP20 at 0x048500  packed    2336 ->   10000  olens=[9, 10, 12, 13]
+    windowed entropy, 37 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 7.017
+
+### _work/unpacked/Graphics/Graphic1.bin  (89268 bytes, whole-file entropy 4.780 b/B)
+    no decodable PP20 stream inside
+    windowed entropy, 11 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 5.578
+
+### _work/unpacked/Graphics/Graphic2.bin  (95942 bytes, whole-file entropy 4.690 b/B)
+    no decodable PP20 stream inside
+    windowed entropy, 12 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 5.396
+
+### _work/unpacked/Graphics/Graphic3.bin  (95008 bytes, whole-file entropy 4.206 b/B)
+    no decodable PP20 stream inside
+    windowed entropy, 12 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 5.260
+
+### _work/unpacked/Graphics/Graphic4.bin  (90198 bytes, whole-file entropy 4.474 b/B)
+    no decodable PP20 stream inside
+    windowed entropy, 12 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 4.861
+
+### _work/unpacked/Graphics/Graphic5.bin  (92604 bytes, whole-file entropy 4.407 b/B)
+    no decodable PP20 stream inside
+    windowed entropy, 12 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 5.181
+
+### _work/unpacked/Graphics/Graphic6.bin  (53172 bytes, whole-file entropy 4.337 b/B)
+    no decodable PP20 stream inside
+    windowed entropy, 7 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 5.204
+
+### _work/unpacked/Graphics/Graphic7.bin  (104704 bytes, whole-file entropy 4.423 b/B)
+    no decodable PP20 stream inside
+    windowed entropy, 13 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 5.786
+
+### _work/unpacked/Sets/Set3.bin  (73728 bytes, whole-file entropy 5.721 b/B)
+    no decodable PP20 stream inside
+    windowed entropy, 9 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 6.219
+
+### _work/unpacked/Sets/Set4.bin  (73728 bytes, whole-file entropy 4.965 b/B)
+    no decodable PP20 stream inside
+    windowed entropy, 9 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 6.619
+
+### _work/unpacked/Sets/Set5.bin  (73984 bytes, whole-file entropy 5.475 b/B)
+    no decodable PP20 stream inside
+    windowed entropy, 10 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 6.003
+
+### _work/unpacked/Sets/Set6.bin  (73728 bytes, whole-file entropy 4.020 b/B)
+    no decodable PP20 stream inside
+    windowed entropy, 9 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 5.025
+
+### _work/unpacked/Sets/Set7.bin  (84480 bytes, whole-file entropy 5.015 b/B)
+    no decodable PP20 stream inside
+    windowed entropy, 11 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 5.519
+
+### _work/unpacked/Sets/set1.bin  (73728 bytes, whole-file entropy 5.478 b/B)
+    no decodable PP20 stream inside
+    windowed entropy, 9 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 5.873
+
+### _work/unpacked/Sets/set2.bin  (73728 bytes, whole-file entropy 5.099 b/B)
+    no decodable PP20 stream inside
+    windowed entropy, 9 windows of 8192 bytes: 0 above 7.5 b/B (0.0 %), max 5.879
+

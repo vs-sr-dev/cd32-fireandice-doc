@@ -1,0 +1,14 @@
+_work/
+__pycache__/
+*.pyc
+
+# no disc content of any kind
+*.iso
+*.wav
+*.cue
+*.bin
+*.adf
+*.png
+*.jpg
+*.iff
+*.mod

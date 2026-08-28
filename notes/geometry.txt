@@ -1,0 +1,70 @@
+### _work/unpacked/Sets/Set3.bin  off=0x0 len=73728   mean score over all strides 94.90
+    stride   8 bytes  (  64 px 1bpp)  score  28.51   30% of mean
+    stride  16 bytes  ( 128 px 1bpp)  score  48.09   51% of mean
+    stride   6 bytes  (  48 px 1bpp)  score  62.11   65% of mean
+    stride   4 bytes  (  32 px 1bpp)  score  63.21   67% of mean
+### _work/unpacked/Sets/Set4.bin  off=0x0 len=73728   mean score over all strides 83.55
+    stride   8 bytes  (  64 px 1bpp)  score  23.30   28% of mean
+    stride  16 bytes  ( 128 px 1bpp)  score  42.22   51% of mean
+    stride 144 bytes  (1152 px 1bpp)  score  57.58   69% of mean
+    stride 160 bytes  (1280 px 1bpp)  score  59.94   72% of mean
+### _work/unpacked/Sets/Set5.bin  off=0x0 len=73984   mean score over all strides 99.21
+    stride   8 bytes  (  64 px 1bpp)  score  25.53   26% of mean
+    stride  16 bytes  ( 128 px 1bpp)  score  43.36   44% of mean
+    stride  24 bytes  ( 192 px 1bpp)  score  63.62   64% of mean
+    stride   4 bytes  (  32 px 1bpp)  score  66.19   67% of mean
+### _work/unpacked/Sets/Set6.bin  off=0x0 len=73728   mean score over all strides 74.42
+    stride   8 bytes  (  64 px 1bpp)  score  14.83   20% of mean
+    stride  16 bytes  ( 128 px 1bpp)  score  31.15   42% of mean
+    stride  10 bytes  (  80 px 1bpp)  score  37.31   50% of mean
+    stride  24 bytes  ( 192 px 1bpp)  score  48.57   65% of mean
+### _work/unpacked/Sets/Set7.bin  off=0x0 len=84480   mean score over all strides 100.35
+    stride   8 bytes  (  64 px 1bpp)  score  36.57   36% of mean
+    stride  16 bytes  ( 128 px 1bpp)  score  50.57   50% of mean
+    stride  24 bytes  ( 192 px 1bpp)  score  59.15   59% of mean
+    stride  32 bytes  ( 256 px 1bpp)  score  62.75   63% of mean
+### _work/unpacked/Sets/set1.bin  off=0x0 len=73728   mean score over all strides 102.11
+    stride   8 bytes  (  64 px 1bpp)  score  28.93   28% of mean
+    stride  16 bytes  ( 128 px 1bpp)  score  45.66   45% of mean
+    stride  24 bytes  ( 192 px 1bpp)  score  62.73   61% of mean
+    stride   4 bytes  (  32 px 1bpp)  score  64.74   63% of mean
+### _work/unpacked/Sets/set2.bin  off=0x0 len=73728   mean score over all strides 100.06
+    stride   8 bytes  (  64 px 1bpp)  score  26.48   26% of mean
+    stride  16 bytes  ( 128 px 1bpp)  score  43.24   43% of mean
+    stride  24 bytes  ( 192 px 1bpp)  score  59.75   60% of mean
+    stride 128 bytes  (1024 px 1bpp)  score  66.41   66% of mean
+### _work/unpacked/Graphics/Graphic1.bin  off=0x0 len=89268   mean score over all strides 91.73
+    stride  32 bytes  ( 256 px 1bpp)  score  19.46   21% of mean
+    stride   8 bytes  (  64 px 1bpp)  score  27.00   29% of mean
+    stride  16 bytes  ( 128 px 1bpp)  score  31.87   35% of mean
+    stride  24 bytes  ( 192 px 1bpp)  score  32.98   36% of mean
+### _work/unpacked/Graphics/Graphic2.bin  off=0x0 len=95942   mean score over all strides 89.88
+    stride  20 bytes  ( 160 px 1bpp)  score  33.18   37% of mean
+    stride  40 bytes  ( 320 px 1bpp)  score  37.39   42% of mean
+    stride  60 bytes  ( 480 px 1bpp)  score  50.76   56% of mean
+    stride  80 bytes  ( 640 px 1bpp)  score  51.94   58% of mean
+### _work/unpacked/Graphics/Graphic3.bin  off=0x0 len=95008   mean score over all strides 76.31
+    stride   8 bytes  (  64 px 1bpp)  score  41.36   54% of mean
+    stride 120 bytes  ( 960 px 1bpp)  score  46.50   61% of mean
+    stride  80 bytes  ( 640 px 1bpp)  score  48.01   63% of mean
+    stride  40 bytes  ( 320 px 1bpp)  score  49.78   65% of mean
+### _work/unpacked/Graphics/Graphic4.bin  off=0x0 len=90198   mean score over all strides 81.01
+    stride  16 bytes  ( 128 px 1bpp)  score  27.32   34% of mean
+    stride   8 bytes  (  64 px 1bpp)  score  27.96   35% of mean
+    stride  32 bytes  ( 256 px 1bpp)  score  33.12   41% of mean
+    stride  24 bytes  ( 192 px 1bpp)  score  38.20   47% of mean
+### _work/unpacked/Graphics/Graphic5.bin  off=0x0 len=92604   mean score over all strides 93.64
+    stride  40 bytes  ( 320 px 1bpp)  score  43.98   47% of mean
+    stride  60 bytes  ( 480 px 1bpp)  score  52.84   56% of mean
+    stride  80 bytes  ( 640 px 1bpp)  score  52.86   56% of mean
+    stride  20 bytes  ( 160 px 1bpp)  score  54.91   59% of mean
+### _work/unpacked/Graphics/Graphic6.bin  off=0x0 len=53172   mean score over all strides 75.35
+    stride  10 bytes  (  80 px 1bpp)  score  36.36   48% of mean
+    stride  20 bytes  ( 160 px 1bpp)  score  45.03   60% of mean
+    stride  80 bytes  ( 640 px 1bpp)  score  48.52   64% of mean
+    stride 100 bytes  ( 800 px 1bpp)  score  48.55   64% of mean
+### _work/unpacked/Graphics/Graphic7.bin  off=0x0 len=104704   mean score over all strides 93.63
+    stride  40 bytes  ( 320 px 1bpp)  score  39.18   42% of mean
+    stride  20 bytes  ( 160 px 1bpp)  score  40.76   44% of mean
+    stride  60 bytes  ( 480 px 1bpp)  score  53.60   57% of mean
+    stride  80 bytes  ( 640 px 1bpp)  score  58.14   62% of mean

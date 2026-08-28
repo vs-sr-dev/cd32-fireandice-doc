@@ -1,0 +1,38 @@
+file                       on disc container                   H b/B  unpacked      used   use%  notes
+AskBoot                       3144 AmigaDOS hunk executable    5.759                             
+Fire&Ice                       655 none                        3.992                             
+Fire&Ice.info                 1717 none                        4.344                             
+FireNTSC                    409820 AmigaDOS hunk executable    6.151                             
+FirePAL                     410184 AmigaDOS hunk executable    6.151                             
+c/IconX                       1452 AmigaDOS hunk executable    6.259                             
+c/SetPatch                   13200 AmigaDOS hunk executable    6.175                             
+Cores/Core1.bin              87088 PowerPacker 2.0             7.734                             
+Cores/core2.bin              80204 PowerPacker 2.0             7.717                             
+Cores/core3.bin              94944 PowerPacker 2.0             7.734                             
+Cores/core4.bin              67472 PowerPacker 2.0             7.754                             
+Cores/core5.bin              54536 PowerPacker 2.0             7.759                             
+Cores/core6.bin              64252 PowerPacker 2.0             7.703                             
+Cores/core7.bin             201424 PowerPacker 2.0             7.756                             
+Graphics/Graphic1.bin        36676 PowerPacker 2.0             7.538                             
+Graphics/Graphic2.bin        40456 PowerPacker 2.0             7.588                             
+Graphics/Graphic3.bin        36504 PowerPacker 2.0             7.584                             
+Graphics/Graphic4.bin        38020 PowerPacker 2.0             7.584                             
+Graphics/Graphic5.bin        38020 PowerPacker 2.0             7.633                             
+Graphics/Graphic6.bin        20260 PowerPacker 2.0             7.513                             
+Graphics/Graphic7.bin        40732 PowerPacker 2.0             7.570                             
+s/startup-sequence             383 none                        3.044                             
+Sets/Set3.bin                50008 PowerPacker 2.0             7.524                             
+Sets/Set4.bin                35120 PowerPacker 2.0             7.532                             
+Sets/Set5.bin                44048 PowerPacker 2.0             7.592                             
+Sets/Set6.bin                35072 PowerPacker 2.0             7.651                             
+Sets/Set7.bin                44792 PowerPacker 2.0             7.583                             
+Sets/set1.bin                43788 PowerPacker 2.0             7.592                             
+Sets/set2.bin                41212 PowerPacker 2.0             7.616                             
+
+files                 29
+packed (RNC)          0
+packed (PowerPacker)  21   -- see tools/pp20.py; RNC totals below stay 0
+entropy > 7.5 b/B     21  Cores/Core1.bin, Cores/core2.bin, Cores/core3.bin, Cores/core4.bin, Cores/core5.bin, Cores/core6.bin, Cores/core7.bin, Graphics/Graphic1.bin, Graphics/Graphic2.bin, Graphics/Graphic3.bin, Graphics/Graphic4.bin, Graphics/Graphic5.bin, Graphics/Graphic6.bin, Graphics/Graphic7.bin, Sets/Set3.bin, Sets/Set4.bin, Sets/Set5.bin, Sets/Set6.bin, Sets/Set7.bin, Sets/set1.bin, Sets/set2.bin
+bytes on disc         2035183
+bytes unpacked (RNC)  0
+bytes used (RNC)      0  (0.0% of unpacked)

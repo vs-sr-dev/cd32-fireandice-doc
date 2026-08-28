@@ -1,0 +1,80 @@
+### _work/iso/FirePAL
+  lea $dff000,aN      (4?f9) : 5
+  movea.l #$dff000,aN (2?7c) : 0
+      0x002ff0  lea      a6
+      0x008a44  lea      a6
+      0x015a26  lea      a0
+      0x015eb2  lea      a0
+      0x01603c  lea      a0
+  raw `00 DF F0 xx` histogram (16 hits, 7 distinct 4th bytes):
+      00 DF F0 00  x5    BLTDDAT
+      00 DF F0 02  x1    DMACONR
+      00 DF F0 1C  x1    INTENAR
+      00 DF F0 80  x2    COP1LCH
+      00 DF F0 88  x2    COPJMP1
+      00 DF F0 96  x4    DMACON
+      00 DF F0 9A  x1    INTENA
+
+### _work/iso/FireNTSC
+  lea $dff000,aN      (4?f9) : 5
+  movea.l #$dff000,aN (2?7c) : 0
+      0x002ea8  lea      a6
+      0x0088d8  lea      a6
+      0x0158bc  lea      a0
+      0x015d48  lea      a0
+      0x015ed2  lea      a0
+  raw `00 DF F0 xx` histogram (16 hits, 7 distinct 4th bytes):
+      00 DF F0 00  x5    BLTDDAT
+      00 DF F0 02  x1    DMACONR
+      00 DF F0 1C  x1    INTENAR
+      00 DF F0 80  x2    COP1LCH
+      00 DF F0 88  x2    COPJMP1
+      00 DF F0 96  x4    DMACON
+      00 DF F0 9A  x1    INTENA
+
+
+=== absolute  move.w #imm,$00DFF0xx  ===
+  $DFF000 BLTDDAT    x5
+  $DFF002 DMACONR    x1
+  $DFF01C INTENAR    x1
+  $DFF080 COP1LCH    x2
+  $DFF088 COPJMP1    x2
+  $DFF096 DMACON     x4
+  $DFF09A INTENA     x1
+  total 16 in 7 distinct registers
+
+=== base loads of $DFF000 ===
+  0x002ff0  lea #$dff000,a6
+  0x008a44  lea #$dff000,a6
+  0x015a26  lea #$dff000,a0
+  0x015eb2  lea #$dff000,a0
+  0x01603c  lea #$dff000,a0
+  5 base loads
+
+=== registers reached as d16(aN) after a base load ===
+  $DFF08E DIWSTRT    x1
+  $DFF090 DIWSTOP    x1
+  $DFF092 DDFSTRT    x1
+  $DFF094 DDFSTOP    x1
+  $DFF096 DMACON     x1
+  $DFF09A INTENA     x1
+  $DFF09E ADKCON     x1
+  $DFF0A0 AUD0LCH    x1
+  $DFF0A4 AUD0LEN    x1
+  $DFF0A6 AUD0PER    x1
+  $DFF0A8 AUD0VOL    x2
+  $DFF0B8 AUD1VOL    x1
+  $DFF0C8 AUD2VOL    x1
+  $DFF0D8 AUD3VOL    x1
+  $DFF1E4 DIWHIGH    x1
+  $DFF1FC FMODE      x1
+  total 17 accesses, 16 distinct registers
+
+=== Akiko ===
+_work/iso/FirePAL                         B80038=2  B8003C=0  C0DE0000=0  ptrload=0  bare 00B800=61
+_work/iso/FireNTSC                        B80038=2  B8003C=0  C0DE0000=0  ptrload=0  bare 00B800=61
+_work/iso/AskBoot                         B80038=0  B8003C=0  C0DE0000=0  ptrload=0  bare 00B800=1
+_work/iso/c/SetPatch                      B80038=0  B8003C=0  C0DE0000=0  ptrload=0  bare 00B800=2
+_work/iso/c/IconX                         B80038=0  B8003C=0  C0DE0000=0  ptrload=0  bare 00B800=0
+----------------------------------------------------------------------------------------------------
+TOTAL  B80038=4  B8003C=0  C0DE0000=0  ptrload=0  bare 00B800=125

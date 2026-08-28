@@ -1,0 +1,21 @@
+Cores/Core1.bin             87088 ->   115900  ratio  75.1%  olens=[9, 10, 12, 13] skip=20  ok
+Cores/core2.bin             80204 ->   105362  ratio  76.1%  olens=[9, 10, 12, 13] skip=30  ok
+Cores/core3.bin             94944 ->   117616  ratio  80.7%  olens=[9, 10, 12, 13] skip= 4  ok
+Cores/core4.bin             67472 ->   112820  ratio  59.8%  olens=[9, 10, 12, 13] skip=12  ok
+Cores/core5.bin             54536 ->    80100  ratio  68.1%  olens=[9, 10, 12, 13] skip=17  ok
+Cores/core6.bin             64252 ->    87094  ratio  73.8%  olens=[9, 10, 12, 13] skip= 9  ok
+Cores/core7.bin            201424 ->   299288  ratio  67.3%  olens=[9, 10, 12, 13] skip= 9  ok
+Graphics/Graphic1.bin       36676 ->    89268  ratio  41.1%  olens=[9, 10, 12, 13] skip= 6  ok
+Graphics/Graphic2.bin       40456 ->    95942  ratio  42.2%  olens=[9, 10, 12, 13] skip= 0  ok
+Graphics/Graphic3.bin       36504 ->    95008  ratio  38.4%  olens=[9, 10, 12, 13] skip= 5  ok
+Graphics/Graphic4.bin       38020 ->    90198  ratio  42.2%  olens=[9, 10, 12, 13] skip=26  ok
+Graphics/Graphic5.bin       38020 ->    92604  ratio  41.1%  olens=[9, 10, 12, 13] skip=27  ok
+Graphics/Graphic6.bin       20260 ->    53172  ratio  38.1%  olens=[9, 10, 12, 13] skip=13  ok
+Graphics/Graphic7.bin       40732 ->   104704  ratio  38.9%  olens=[9, 10, 12, 13] skip=19  ok
+Sets/Set3.bin               50008 ->    73728  ratio  67.8%  olens=[9, 10, 12, 13] skip=30  ok
+Sets/Set4.bin               35120 ->    73728  ratio  47.6%  olens=[9, 10, 12, 13] skip=14  ok
+Sets/Set5.bin               44048 ->    73984  ratio  59.5%  olens=[9, 10, 12, 13] skip=28  ok
+Sets/Set6.bin               35072 ->    73728  ratio  47.6%  olens=[9, 10, 12, 13] skip= 0  ok
+Sets/Set7.bin               44792 ->    84480  ratio  53.0%  olens=[9, 10, 12, 13] skip=11  ok
+Sets/set1.bin               43788 ->    73728  ratio  59.4%  olens=[9, 10, 12, 13] skip= 7  ok
+Sets/set2.bin               41212 ->    73728  ratio  55.9%  olens=[9, 10, 12, 13] skip= 8  ok
