@@ -119,6 +119,10 @@ tries to assign ([03-boot-chain.md](03-boot-chain.md)), this executable cannot
 run from this disc on an A1200. That is the second disc in the set with that
 property; Banshee was the first.
 
-`Supervisor` (−30) is called seven times and `Alert` (−84) three times. A
-program that enters supervisor mode seven times is not asking the OS for much,
-which is confirmed by the register scans in [10-hardware.md](10-hardware.md).
+`Supervisor` (−30) is called **once**, early on. The offset −30 occurs seven times in
+all, but the other six are other libraries' first function: `Open` three times,
+`ReadJoyPort` twice, `GetCopyNV` once. The program takes the machine over after that,
+as the register scans in [10-hardware.md](10-hardware.md) confirm.
+
+*Until December 2026 this page gave all seven to `Supervisor`, and read three calls at
+−84 as `Alert`: they are `Lock` twice and `RemTimerInt` once.*
